@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #FFFFFF;
+    color: #253238;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F5F7F6;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5D2;
+    border-radius: 6px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94A39E;
+  }
+}
+
+@layer components {
+  .erp-panel {
+    @apply bg-white border border-[#E5E9E7] rounded-xl shadow-sm;
+  }
+  .erp-card {
+    @apply bg-white border border-[#E5E9E7] rounded-lg transition-colors duration-150;
+  }
+  .erp-card-muted {
+    @apply bg-[#F5F7F6] border border-[#E5E9E7] rounded-lg;
+  }
+  .os-input {
+    @apply w-full bg-white border border-[#E5E9E7] rounded-lg px-3.5 py-2.5 text-sm text-[#253238] placeholder-[#718096] focus:outline-none focus:border-[#21865B] focus:ring-2 focus:ring-[#21865B]/15 transition;
+  }
+  .os-select {
+    @apply os-input appearance-none cursor-pointer;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-semibold text-white bg-[#21865B] hover:bg-[#1A6B48] disabled:opacity-50 disabled:cursor-not-allowed transition-colors;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-[#253238] bg-[#F5F7F6] hover:bg-[#EAEFED] border border-[#E5E9E7] disabled:opacity-50 transition-colors;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-lg text-sm font-semibold text-red-700 bg-red-50 hover:bg-red-100 border border-red-200 transition-colors;
+  }
+}

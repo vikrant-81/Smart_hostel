@@ -1,0 +1,25 @@
+# Backend
+backend/target/
+**/application-local.yml
+backend/application-local.yml
+backend/src/main/resources/application-local.yml
+backend/*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

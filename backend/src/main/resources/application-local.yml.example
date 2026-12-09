@@ -1,0 +1,6 @@
+# Copy this file to backend/src/main/resources/application-local.yml (gitignored)
+# and set your local MySQL application credentials, OR set DB_USERNAME and DB_PASSWORD env vars.
+spring:
+  datasource:
+    username: smart_campus_app
+    password: CHANGE_ME_STRONG_PASSWORD
